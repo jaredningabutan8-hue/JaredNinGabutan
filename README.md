@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-"Personal portfolio of Jared Nin A. Gabutan">
 <title>Jared Nin A. Gabutan | Portfolio</title>
 <style>}
 </style>
