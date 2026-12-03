@@ -23,9 +23,4 @@
 </main>
 <footer><div class="foot container"><p>© <span id="year"></span> Jared Nin A. Gabutan</p><a href="#home">Back to top ↑</a></div></footer>
 <script>
-const menu=document.getElementById('menu'),links=document.getElementById('links');
-menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',open?'true':'false');menu.setAttribute('aria-label',open?'Close menu':'Open menu')});
-links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false')}));
-document.getElementById('year').textContent=new Date().getFullYear();
-</script>
-</body></html>
+
