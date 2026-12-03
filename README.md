@@ -1,9 +1,4 @@
 <!DOCTYPE html>
-<title>Jared Nin A. Gabutan | Portfolio</title>
-<style>}
-</style>
-</head>
-<body>
 <header><nav class="container"><a class="logo" href="#home">J<span>.</span>G</a><button class="menu" id="menu" aria-label="Open menu" aria-expanded="false">☰</button><ul class="nav-links" id="links"><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#interests">Interests</a></li><li><a href="#goals">Goals</a></li></ul></nav></header>
 <main>
 <section class="hero container" id="home"><div><p class="eyebrow">PERSONAL PORTFOLIO</p><h1>Hello, I'm <span>Jared Nin A. Gabutan.</span></h1><p>A student at CTU who enjoys gaming, music, hiking, singing, and dancing.</p><a class="button" href="#about">Discover my portfolio&nbsp; ↘</a></div><div class="art" aria-label="Decorative JG initials"><div class="orbit"></div><div class="orbit two"></div><div class="initials">JG</div></div></section>
