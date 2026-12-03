@@ -1,9 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Personal portfolio of Jared Nin A. Gabutan">
+"Personal portfolio of Jared Nin A. Gabutan">
 <title>Jared Nin A. Gabutan | Portfolio</title>
 <style>}
 </style>
