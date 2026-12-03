@@ -22,5 +22,3 @@
 <section class="content container" id="goals"><div class="goal"><p class="eyebrow">LOOKING AHEAD</p><h2>My <span>Goals</span></h2><p>I want to keep learning, improve my abilities, and make the most of the opportunities that come my way.</p><p class="note">Every new experience is a chance to grow.</p></div></section>
 </main>
 <footer><div class="foot container"><p>© <span id="year"></span> Jared Nin A. Gabutan</p><a href="#home">Back to top ↑</a></div></footer>
-<script>
-
